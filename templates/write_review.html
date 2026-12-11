@@ -1,0 +1,182 @@
+{% extends 'base.html' %}
+
+{% block title %}Write Review - Campus Reviews{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="custom-card p-4 p-md-5">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="stat-icon me-3 m-0" style="width: 54px; height: 54px;">
+                        <i class="fas fa-edit text-primary"></i>
+                    </div>
+                    <div>
+                        <h3 class="fw-bold mb-0">Write a College Review</h3>
+                        <p class="text-muted small mb-0">Share authentic feedback for Engineering Colleges in Telangana</p>
+                    </div>
+                </div>
+
+                <form method="POST" action="{{ url_for('write_review') }}">
+                    <!-- College Selection Dropdown -->
+                    <div class="mb-4">
+                        <label for="college_id" class="form-label fw-bold">Select Engineering College (Telangana Only)</label>
+                        <select class="form-select form-select-lg border-primary" id="college_id" name="college_id" required>
+                            <option value="" disabled selected>-- Choose from 100+ Telangana Colleges --</option>
+                            {% for college in colleges %}
+                                <option value="{{ college.id }}" {% if selected_college_id == college.id %}selected{% endif %}>
+                                    {{ college.name }} ({{ college.code }}) - {{ college.location }}
+                                </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <!-- Overall Star Rating -->
+                    <div class="mb-4 p-3 bg-light rounded border">
+                        <label class="form-label fw-bold d-block">Overall Rating</label>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="star-input-group">
+                                <input type="radio" id="star5" name="rating" value="5" required />
+                                <label for="star5" title="5 stars"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star4" name="rating" value="4" />
+                                <label for="star4" title="4 stars"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star3" name="rating" value="3" />
+                                <label for="star3" title="3 stars"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star2" name="rating" value="2" />
+                                <label for="star2" title="2 stars"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star1" name="rating" value="1" />
+                                <label for="star1" title="1 star"><i class="fas fa-star"></i></label>
+                            </div>
+                            <span id="selectedRatingText" class="fw-bold text-primary">Select stars</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Title -->
+                    <div class="mb-3">
+                        <label for="title" class="form-label fw-bold">Review Title</label>
+                        <input type="text" class="form-control" id="title" name="title" 
+                               placeholder="e.g. Excellent placement cell and experienced faculty" required>
+                    </div>
+
+                    <!-- Review Description -->
+                    <div class="mb-4">
+                        <label for="rawReviewText" class="form-label fw-bold">Review Description</label>
+                        <textarea class="form-control" id="rawReviewText" name="raw_review" rows="5" 
+                                  placeholder="Describe faculty, placements, labs, campus infrastructure, hostel, and sports in detail..." required></textarea>
+                        
+                        <!-- Real-time Spellcheck & Grammar Auto-Correction Preview Box -->
+                        <div id="spellcheckPreviewContainer" class="mt-3 p-3 bg-light border rounded border-primary" style="display: none;">
+                            <div class="d-flex align-items-center mb-1 text-primary fw-bold small">
+                                <i class="fas fa-magic me-2"></i> Auto Spell & Grammar Correction Preview:
+                            </div>
+                            <p id="correctedReviewPreview" class="mb-0 text-dark small fst-italic"></p>
+                        </div>
+                    </div>
+
+                    <!-- Category Ratings Grid -->
+                    <h5 class="fw-bold mb-3 border-bottom pb-2"><i class="fas fa-sliders-h text-primary me-2"></i>Category Specific Ratings (1 - 5)</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Faculty</label>
+                            <select name="faculty_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Placements</label>
+                            <select name="placement_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Infrastructure</label>
+                            <select name="infra_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Campus Life</label>
+                            <select name="campus_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Hostel</label>
+                            <select name="hostel_rating" class="form-select form-select-sm">
+                                <option value="4" selected>4 - Good</option>
+                                <option value="5">5 - Excellent</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Sports</label>
+                            <select name="sports_rating" class="form-select form-select-sm">
+                                <option value="4" selected>4 - Good</option>
+                                <option value="5">5 - Excellent</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Laboratories</label>
+                            <select name="labs_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Library</label>
+                            <select name="library_rating" class="form-select form-select-sm">
+                                <option value="5" selected>5 - Excellent</option>
+                                <option value="4">4 - Good</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <label class="small fw-semibold text-muted">Transportation</label>
+                            <select name="transport_rating" class="form-select form-select-sm">
+                                <option value="4" selected>4 - Good</option>
+                                <option value="5">5 - Excellent</option>
+                                <option value="3">3 - Average</option>
+                                <option value="2">2 - Poor</option>
+                                <option value="1">1 - Terrible</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-3 pt-3 border-top">
+                        <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary-custom px-4 fs-6">
+                            <i class="fas fa-paper-plane me-2"></i> Submit & Analyze Sentiment
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

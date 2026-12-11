@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+
+{% block title %}Admin Dashboard - Campus Reviews{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+        <div>
+            <span class="badge bg-dark text-white mb-2">Administrator Panel</span>
+            <h2 class="fw-bold mb-0">Platform Overview & Management</h2>
+        </div>
+        <div class="d-flex gap-2 mt-3 mt-md-0">
+            <a href="{{ url_for('export_reviews') }}" class="btn btn-success">
+                <i class="fas fa-file-csv me-1"></i> Export Reviews CSV
+            </a>
+            <a href="{{ url_for('manage_reviews') }}" class="btn btn-outline-custom">
+                <i class="fas fa-comment-slash me-1"></i> Spam Moderation
+            </a>
+        </div>
+    </div>
+
+    <!-- Admin Stats Grid -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-3 col-6">
+            <div class="stat-card">
+                <div class="stat-icon bg-primary text-white">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="stat-number">{{ stats.total_colleges }}</div>
+                <div class="text-muted small fw-semibold">Telangana Colleges</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="stat-card">
+                <div class="stat-icon bg-success text-white">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-number">{{ stats.total_users }}</div>
+                <div class="text-muted small fw-semibold">Registered Users</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="stat-card">
+                <div class="stat-icon bg-info text-white">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <div class="stat-number">{{ stats.total_reviews }}</div>
+                <div class="text-muted small fw-semibold">Total Reviews</div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="stat-card">
+                <div class="stat-icon bg-warning text-white">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="stat-number">{{ stats.flagged_reviews }}</div>
+                <div class="text-muted small fw-semibold">Flagged / Spam</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Quick Navigation Links -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="custom-card p-4 text-center">
+                <i class="fas fa-comments fa-2x text-primary mb-3"></i>
+                <h5 class="fw-bold">Manage Reviews</h5>
+                <p class="text-muted small">Approve, moderate, or delete spam reviews across all Telangana colleges.</p>
+                <a href="{{ url_for('manage_reviews') }}" class="btn btn-outline-custom w-100">
+                    Review Moderation <i class="fas fa-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="custom-card p-4 text-center">
+                <i class="fas fa-users-cog fa-2x text-success mb-3"></i>
+                <h5 class="fw-bold">Manage Users</h5>
+                <p class="text-muted small">View registered student accounts, manage roles, and enforce moderation.</p>
+                <a href="{{ url_for('manage_users') }}" class="btn btn-outline-custom w-100">
+                    User Accounts <i class="fas fa-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="custom-card p-4 text-center">
+                <i class="fas fa-university fa-2x text-info mb-3"></i>
+                <h5 class="fw-bold">Manage Colleges</h5>
+                <p class="text-muted small">Add new engineering colleges or update NAAC, NBA, and course information.</p>
+                <a href="{{ url_for('manage_colleges') }}" class="btn btn-outline-custom w-100">
+                    College Directory <i class="fas fa-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

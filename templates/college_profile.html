@@ -1,0 +1,189 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ college.name }} - Review & Sentiment Analytics{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <!-- Header Hero Card -->
+    <div class="glass-panel p-4 p-md-5 mb-4 border-primary">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mb-4 mb-lg-0">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                    <span class="badge bg-primary px-3 py-2 fs-6 rounded-pill">{{ college.code }}</span>
+                    <span class="badge bg-light text-dark border p-2">NAAC Grade {{ college.naac_grade }}</span>
+                    <span class="badge bg-success p-2">NBA {{ college.nba_status }}</span>
+                </div>
+                <h1 class="fw-bold mb-2 text-dark">{{ college.name }}</h1>
+                <p class="text-secondary fs-6 mb-3">
+                    <i class="fas fa-map-marker-alt text-primary me-2"></i> {{ college.location }} &nbsp;|&nbsp; 
+                    <i class="fas fa-university me-1"></i> Affiliated to {{ college.university }}
+                </p>
+                <div class="mb-3">
+                    <span class="fw-bold text-dark me-2">Courses Offered:</span>
+                    <span class="text-muted">{{ college.courses }}</span>
+                </div>
+                {% if college.website %}
+                    <a href="{{ college.website }}" target="_blank" class="btn btn-outline-custom btn-sm">
+                        <i class="fas fa-globe me-1"></i> Official Website <i class="fas fa-external-link-alt ms-1 small"></i>
+                    </a>
+                {% endif %}
+            </div>
+
+            <!-- Recommendation & Rating Column -->
+            <div class="col-lg-4 text-lg-end border-lg-start ps-lg-4">
+                <div class="mb-2">
+                    <span class="small text-muted fw-bold uppercase">AI Recommendation Prediction</span>
+                </div>
+                <div class="mb-3">
+                    {% if recommendation == 'Highly Recommended' %}
+                        <span class="rec-badge rec-highly"><i class="fas fa-award me-1"></i> Highly Recommended</span>
+                    {% elif recommendation == 'Recommended' %}
+                        <span class="rec-badge rec-recommended"><i class="fas fa-thumbs-up me-1"></i> Recommended</span>
+                    {% elif recommendation == 'Average' %}
+                        <span class="rec-badge rec-average"><i class="fas fa-minus-circle me-1"></i> Average</span>
+                    {% else %}
+                        <span class="rec-badge rec-not"><i class="fas fa-exclamation-triangle me-1"></i> Not Recommended</span>
+                    {% endif %}
+                </div>
+
+                <div class="display-4 fw-bold text-dark">{{ "%.1f"|format(stats.avg_rating or 0) }}</div>
+                <div class="star-rating-display mb-1 fs-5">
+                    {% for i in range(1, 6) %}
+                        <i class="fas fa-star {% if i <= (stats.avg_rating or 0) %}text-warning{% else %}text-muted opacity-25{% endif %}"></i>
+                    {% endfor %}
+                </div>
+                <div class="text-muted small mb-3">Based on {{ stats.total_reviews }} student reviews</div>
+
+                <a href="{{ url_for('write_review', college_id=college.id) }}" class="btn btn-primary-custom w-100">
+                    <i class="fas fa-pen me-2"></i> Review This College
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics & Breakdown Section -->
+    <div class="row g-4 mb-5">
+        <!-- Sentiment Pie Chart -->
+        <div class="col-lg-5">
+            <div class="custom-card p-4 h-100">
+                <h5 class="fw-bold mb-3 border-bottom pb-2">
+                    <i class="fas fa-pie-chart text-primary me-2"></i>Sentiment Analysis Pie Chart
+                </h5>
+                <div style="height: 240px; position: relative;">
+                    <canvas id="sentimentPieChart"></canvas>
+                </div>
+                <div class="row text-center mt-3 pt-3 border-top g-2">
+                    <div class="col-4">
+                        <div class="fw-bold text-success">{{ stats.pos_pct }}%</div>
+                        <div class="small text-muted">Positive 😊</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="fw-bold text-warning">{{ stats.neu_pct }}%</div>
+                        <div class="small text-muted">Neutral 😐</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="fw-bold text-danger">{{ stats.neg_pct }}%</div>
+                        <div class="small text-muted">Negative 😞</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Ratings Breakdown -->
+        <div class="col-lg-7">
+            <div class="custom-card p-4 h-100">
+                <h5 class="fw-bold mb-3 border-bottom pb-2">
+                    <i class="fas fa-list-check text-primary me-2"></i>Category Performance Ratings
+                </h5>
+                <div class="row g-3">
+                    {% set categories = [
+                        ('Faculty & Teaching', stats.avg_faculty or 4.0),
+                        ('Placements & Packages', stats.avg_placement or 4.0),
+                        ('Infrastructure & Campus', stats.avg_infra or 4.0),
+                        ('Campus Life & Events', stats.avg_campus or 4.0),
+                        ('Hostel & Mess Facilities', stats.avg_hostel or 4.0),
+                        ('Sports & Extracurriculars', stats.avg_sports or 4.0),
+                        ('Laboratories & Equipment', stats.avg_labs or 4.0),
+                        ('Library & Study Spaces', stats.avg_library or 4.0),
+                        ('Transportation & Connectivity', stats.avg_transport or 4.0)
+                    ] %}
+                    {% for name, score in categories %}
+                    <div class="col-md-6 mb-2">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <span class="category-progress-title">{{ name }}</span>
+                            <span class="fw-bold text-dark small">{{ "%.1f"|format(score) }}/5</span>
+                        </div>
+                        <div class="progress progress-custom">
+                            <div class="progress-bar progress-bar-custom" style="width: {{ (score / 5.0) * 100 }}%"></div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- College Reviews Section -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="fw-bold mb-0"><i class="fas fa-comments text-primary me-2"></i>Student Reviews for {{ college.code }}</h4>
+        <span class="text-muted small">{{ reviews|length }} review(s)</span>
+    </div>
+
+    <div class="row g-4">
+        {% if reviews %}
+            {% for review in reviews %}
+            <div class="col-lg-6">
+                <div class="custom-card p-4">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <h5 class="fw-bold mb-1">{{ review.title }}</h5>
+                        <span class="badge-sentiment badge-{{ review.sentiment.lower() }}">
+                            {% if review.sentiment == 'Positive' %}😊 Positive
+                            {% elif review.sentiment == 'Neutral' %}😐 Neutral
+                            {% else %}😞 Negative{% endif %}
+                        </span>
+                    </div>
+
+                    <div class="star-rating-display mb-2">
+                        {% for i in range(1, 6) %}
+                            <i class="fas fa-star {% if i <= review.rating %}text-warning{% else %}text-muted opacity-25{% endif %}"></i>
+                        {% endfor %}
+                        <span class="ms-2 text-dark small fw-bold">{{ review.rating }}/5</span>
+                    </div>
+
+                    <p class="text-secondary small mb-3">
+                        "{{ review.corrected_review }}"
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center pt-2 border-top small text-muted">
+                        <div><i class="fas fa-user-circle me-1"></i> {{ review.user_name }}</div>
+                        <div><i class="far fa-calendar-alt me-1"></i> {{ review.created_at[:10] }}</div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <div class="col-12 text-center py-5">
+                <i class="fas fa-comment-dots fa-3x text-muted mb-3 opacity-50"></i>
+                <h5>No reviews submitted yet for {{ college.name }}</h5>
+                <p class="text-muted small">Be the first student to review this institution!</p>
+                <a href="{{ url_for('write_review', college_id=college.id) }}" class="btn btn-primary-custom btn-sm mt-2">
+                    <i class="fas fa-pen me-1"></i> Write Review
+                </a>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderSentimentPieChart(
+            "sentimentPieChart", 
+            {{ stats.pos_pct|default(0) }}, 
+            {{ stats.neu_pct|default(0) }}, 
+            {{ stats.neg_pct|default(0) }}
+        );
+    });
+</script>
+{% endblock %}

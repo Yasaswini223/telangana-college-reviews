@@ -1,0 +1,117 @@
+{
+    "best_model_name": "Logistic Regression",
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "confusion_matrix": [
+                [
+                    40,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    40,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    40
+                ]
+            ],
+            "labels": [
+                "Positive",
+                "Neutral",
+                "Negative"
+            ]
+        },
+        "Multinomial Naive Bayes": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "confusion_matrix": [
+                [
+                    40,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    40,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    40
+                ]
+            ],
+            "labels": [
+                "Positive",
+                "Neutral",
+                "Negative"
+            ]
+        },
+        "Support Vector Machine": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "confusion_matrix": [
+                [
+                    40,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    40,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    40
+                ]
+            ],
+            "labels": [
+                "Positive",
+                "Neutral",
+                "Negative"
+            ]
+        },
+        "Random Forest": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "confusion_matrix": [
+                [
+                    40,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    40,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    40
+                ]
+            ],
+            "labels": [
+                "Positive",
+                "Neutral",
+                "Negative"
+            ]
+        }
+    }
+}

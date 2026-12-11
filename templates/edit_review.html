@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block title %}Edit Review - Campus Reviews{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="custom-card p-4 p-md-5">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="stat-icon me-3 m-0" style="width: 54px; height: 54px;">
+                        <i class="fas fa-edit text-primary"></i>
+                    </div>
+                    <div>
+                        <h3 class="fw-bold mb-0">Edit Review</h3>
+                        <p class="text-muted small mb-0">Update your review for {{ review.college_name }}</p>
+                    </div>
+                </div>
+
+                <form method="POST" action="{{ url_for('edit_review', review_id=review.id) }}">
+                    <!-- College Display -->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold text-muted">College</label>
+                        <input type="text" class="form-control bg-light" value="{{ review.college_name }}" readonly>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="mb-4 p-3 bg-light rounded border">
+                        <label class="form-label fw-bold d-block">Overall Rating</label>
+                        <div class="star-rating-display fs-3">
+                            {% for i in range(1, 6) %}
+                                <input type="radio" name="rating" value="{{ i }}" id="edit_star_{{ i }}" {% if review.rating == i %}checked{% endif %} required>
+                                <label for="edit_star_{{ i }}" class="me-2 cursor-pointer">{{ i }} ★</label>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    <!-- Review Title -->
+                    <div class="mb-3">
+                        <label for="title" class="form-label fw-bold">Review Title</label>
+                        <input type="text" class="form-control" id="title" name="title" value="{{ review.title }}" required>
+                    </div>
+
+                    <!-- Review Description -->
+                    <div class="mb-4">
+                        <label for="rawReviewText" class="form-label fw-bold">Review Description</label>
+                        <textarea class="form-control" id="rawReviewText" name="raw_review" rows="5" required>{{ review.raw_review }}</textarea>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-3 pt-3 border-top">
+                        <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary-custom px-4">
+                            <i class="fas fa-save me-2"></i> Save Changes & Re-Analyze
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

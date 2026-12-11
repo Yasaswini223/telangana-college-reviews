@@ -1,0 +1,601 @@
+text,label,rating
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. The faculty members at MGIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,1
+"The college encourages active participation in hackathons, project expos, and national level technical contests. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"The faculty members at CVR College of Engineering are exceptionally supportive, qualified, and always encourage research projects. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time. College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+"Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,5
+Infrastructure is decent but the laboratories require modernization and upgraded equipment. Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Campus life is balanced with moderate focus on both academics and extracurricular activities. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.",Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return.,Negative,1
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Placements have been outstanding this academic year with top tier IT and core companies visiting the campus. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Transportation fees are slightly high compared to public transport options available nearby.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,1
+Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Transportation fees are slightly high compared to public transport options available nearby.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus. Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,4
+Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+Transportation fees are slightly high compared to public transport options available nearby. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Administrative response to student complaints is sluggish and unhelpful.",Negative,2
+"Great academic environment and excellent encouragement for student startups and innovation projects. Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+"Transportation fees are slightly high compared to public transport options available nearby. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,1
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"The faculty members at MLR Institute of Technology are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+"Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works. Library lacks sufficient copies of core subject reference books during examination time.",Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,1
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Infrastructure is decent but the laboratories require modernization and upgraded equipment.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Laboratories have modern instruments and hardware setups required for hands-on learning.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,1
+"Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. The faculty members at Sreenidhi Institute of Science and Technology are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+"Infrastructure is decent but the laboratories require modernization and upgraded equipment. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects.,Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Placements are below expectations with very few core engineering companies visiting the campus.",Negative,1
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+"Laboratories have modern instruments and hardware setups required for hands-on learning. The faculty members at CMR Engineering College are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,1
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,5
+"Transportation fees are slightly high compared to public transport options available nearby. College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+"Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+"The college encourages active participation in hackathons, project expos, and national level technical contests. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"Great academic environment and excellent encouragement for student startups and innovation projects. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+Great academic environment and excellent encouragement for student startups and innovation projects. Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Placements in CSE and ECE branches are top notch with competitive salary packages offered.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+"Administrative response to student complaints is sluggish and unhelpful. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.",Positive,4
+"Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities. The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+"High tuition and transportation fees with disappointing facilities provided in return. Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,1
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. The faculty members at GNITS are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,1
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+"Laboratory instruments are frequently non-functional or broken during practical examination sessions. Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"Great academic environment and excellent encouragement for student startups and innovation projects. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Placements are below expectations with very few core engineering companies visiting the campus.",Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+"Infrastructure is decent but the laboratories require modernization and upgraded equipment. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+"Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance. Transportation fees are slightly high compared to public transport options available nearby.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+Great academic environment and excellent encouragement for student startups and innovation projects.,Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"Placements in CSE and ECE branches are top notch with competitive salary packages offered. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities. The faculty members at MVSR Engineering College are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+"Laboratory instruments are frequently non-functional or broken during practical examination sessions. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus. Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. Infrastructure is decent but the laboratories require modernization and upgraded equipment.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Laboratories have modern instruments and hardware setups required for hands-on learning.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+"Administrative response to student complaints is sluggish and unhelpful. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,2
+Placements in CSE and ECE branches are top notch with competitive salary packages offered. Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,1
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+"Placements in CSE and ECE branches are top notch with competitive salary packages offered. The faculty members at GRIET are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+Overall highly recommended institution for students aiming for strong technical foundation and career growth. Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+"Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Infrastructure is decent but the laboratories require modernization and upgraded equipment.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.",Negative,2
+"The faculty members at MGIT are exceptionally supportive, qualified, and always encourage research projects. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests. Overall highly recommended institution for students aiming for strong technical foundation and career growth.",Positive,4
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"Great academic environment and excellent encouragement for student startups and innovation projects. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning. Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"The faculty members at CMR Engineering College are exceptionally supportive, qualified, and always encourage research projects. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,1
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Placements in CSE and ECE branches are top notch with competitive salary packages offered. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,5
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,1
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,4
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Laboratories have modern instruments and hardware setups required for hands-on learning.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. Laboratories have modern instruments and hardware setups required for hands-on learning.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Administrative response to student complaints is sluggish and unhelpful.",Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Overall highly recommended institution for students aiming for strong technical foundation and career growth.",Positive,5
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works. Placements are below expectations with very few core engineering companies visiting the campus.",Negative,1
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time. Campus life is balanced with moderate focus on both academics and extracurricular activities.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Placements in CSE and ECE branches are top notch with competitive salary packages offered.",Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+"Laboratories have modern instruments and hardware setups required for hands-on learning. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+Infrastructure is decent but the laboratories require modernization and upgraded equipment. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects.,Positive,4
+"Infrastructure is decent but the laboratories require modernization and upgraded equipment. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+"Campus life is balanced with moderate focus on both academics and extracurricular activities. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. Library lacks sufficient copies of core subject reference books during examination time.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities. The faculty members at BVRIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+Laboratories have modern instruments and hardware setups required for hands-on learning. Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+"Administrative response to student complaints is sluggish and unhelpful. Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,2
+"The faculty members at MGIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. High tuition and transportation fees with disappointing facilities provided in return.,Negative,1
+"Laboratories have modern instruments and hardware setups required for hands-on learning. The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,4
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. High tuition and transportation fees with disappointing facilities provided in return.,Negative,1
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. The faculty members at VBIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. High tuition and transportation fees with disappointing facilities provided in return.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,5
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. High tuition and transportation fees with disappointing facilities provided in return.,Negative,2
+"Great academic environment and excellent encouragement for student startups and innovation projects. The faculty members at CBIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+"Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+"Library lacks sufficient copies of core subject reference books during examination time. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,2
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. The faculty members at VNR VJIET are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+"Overall not recommended unless you are willing to prepare for off-campus placements completely on your own. Lack of encouragement for sports, cultural activities, or technical clubs on campus.",Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects. Placements have been outstanding this academic year with top tier IT and core companies visiting the campus.,Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+Placements in CSE and ECE branches are top notch with competitive salary packages offered.,Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects. Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+"Friendly management, helpful teaching staff, and great peer learning opportunities. The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,4
+"Infrastructure is decent but the laboratories require modernization and upgraded equipment. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return. Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+High tuition and transportation fees with disappointing facilities provided in return.,Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,4
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. High tuition and transportation fees with disappointing facilities provided in return.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+Overall highly recommended institution for students aiming for strong technical foundation and career growth. Laboratories have modern instruments and hardware setups required for hands-on learning.,Positive,5
+Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.,Neutral,3
+Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,2
+"The faculty members at GRIET are exceptionally supportive, qualified, and always encourage research projects. The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. High tuition and transportation fees with disappointing facilities provided in return.",Negative,2
+"Faculty members explain complex concepts clearly with practical demonstrations and real world case studies. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works. Canteen hygiene is poor and limited food choices are offered to students.",Negative,1
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,4
+"Transportation fees are slightly high compared to public transport options available nearby. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"Placements have been outstanding this academic year with top tier IT and core companies visiting the campus. The faculty members at Stanley College of Engineering are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance. Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful. Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. The faculty members at MGIT are exceptionally supportive, qualified, and always encourage research projects.",Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,1
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,5
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Administrative response to student complaints is sluggish and unhelpful.,Negative,2
+"The placement cell conducts rigorous training sessions on coding, aptitude, and soft skills from 3rd year onwards.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+Overall highly recommended institution for students aiming for strong technical foundation and career growth.,Positive,4
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,4
+Infrastructure is decent but the laboratories require modernization and upgraded equipment. Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.,Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects. Great academic environment and excellent encouragement for student startups and innovation projects.,Positive,4
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1
+"Great academic environment and excellent encouragement for student startups and innovation projects. Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities. Transportation fees are slightly high compared to public transport options available nearby.,Neutral,3
+Canteen hygiene is poor and limited food choices are offered to students. Canteen hygiene is poor and limited food choices are offered to students.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.",Positive,4
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added. Infrastructure is decent but the laboratories require modernization and upgraded equipment.",Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works. Laboratory instruments are frequently non-functional or broken during practical examination sessions.",Negative,2
+Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently.,Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent. Transportation fees are slightly high compared to public transport options available nearby.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"The college encourages active participation in hackathons, project expos, and national level technical contests.",Positive,4
+"Library has adequate books for syllabus, though adding more latest domain books would be beneficial.",Neutral,3
+Administrative response to student complaints is sluggish and unhelpful.,Negative,1
+"Transportation facilities cover almost all major routes across Hyderabad and Secunderabad efficiently. Campus life is vibrant with regular cultural fests, technical symposiums, and sports competitions organized every semester.",Positive,5
+"The curriculum is aligned with university guidelines, though more industry-ready practical modules could be added.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing. Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,1
+"Library has an extensive collection of reference books, international journals, and quiet reading halls.",Positive,4
+Infrastructure is decent but the laboratories require modernization and upgraded equipment.,Neutral,3
+Library lacks sufficient copies of core subject reference books during examination time. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+"The faculty members at Stanley College of Engineering are exceptionally supportive, qualified, and always encourage research projects.",Positive,4
+Campus life is balanced with moderate focus on both academics and extracurricular activities.,Neutral,3
+"Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,2
+"Great academic environment and excellent encouragement for student startups and innovation projects. Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place.",Positive,5
+"Sports facilities exist for cricket and volleyball, but indoor sports complex needs better maintenance. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.",Neutral,3
+Faculty in certain departments lack teaching skills and rely purely on outdated textbook slides.,Negative,2
+"Friendly management, helpful teaching staff, and great peer learning opportunities.",Positive,4
+"Management is approachable for academic grievances, though administrative approvals can take time. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Placements are below expectations with very few core engineering companies visiting the campus.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Placements in CSE and ECE branches are top notch with competitive salary packages offered.",Positive,4
+"Campus life is balanced with moderate focus on both academics and extracurricular activities. Management is approachable for academic grievances, though administrative approvals can take time.",Neutral,3
+"Lack of encouragement for sports, cultural activities, or technical clubs on campus. Overall not recommended unless you are willing to prepare for off-campus placements completely on your own.",Negative,2
+"Hostel facilities are clean, hygienic food is served in the mess, and strict safety measures are in place. Great academic environment and excellent encouragement for student startups and innovation projects.",Positive,5
+"Management is approachable for academic grievances, though administrative approvals can take time. Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.",Neutral,3
+Strict rules and extreme pressure regarding attendance without focus on actual conceptual understanding.,Negative,2
+"Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library. Overall highly recommended institution for students aiming for strong technical foundation and career growth.",Positive,4
+"Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure. Canteen food quality is moderate with reasonable prices, though seating capacity can be expanded.",Neutral,3
+Hostel food quality is substandard and basic amenities like clean drinking water and hot water are frequently missing.,Negative,1
+Great academic environment and excellent encouragement for student startups and innovation projects.,Positive,5
+"Hostel facilities need minor improvements and Wi-Fi connectivity is occasionally slow in peak hours. Faculty members are experienced, though some departments lack proper guest lectures and industrial exposure.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions.,Negative,2
+"Library has an extensive collection of reference books, international journals, and quiet reading halls. Infrastructure is state of the art with well equipped computer labs, high speed Wi-Fi, and a vast digital library.",Positive,5
+"College rules are somewhat strict regarding attendance and dress code, but overall environment is decent.",Neutral,3
+Laboratory instruments are frequently non-functional or broken during practical examination sessions. Placements are below expectations with very few core engineering companies visiting the campus.,Negative,1
+Faculty members explain complex concepts clearly with practical demonstrations and real world case studies.,Positive,5
+Placements are average with mostly mass recruiters visiting campus. Higher packages depend on personal effort.,Neutral,3
+"High tuition and transportation fees with disappointing facilities provided in return. Infrastructure is poorly maintained, computer systems in labs are outdated, and Wi-Fi rarely works.",Negative,1

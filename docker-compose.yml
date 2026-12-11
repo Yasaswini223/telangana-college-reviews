@@ -1,0 +1,10 @@
+
+services:
+  college-reviews:
+    build: .
+    container_name: telangana-college-reviews
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./campus_reviews.db:/app/campus_reviews.db
+    restart: unless-stopped

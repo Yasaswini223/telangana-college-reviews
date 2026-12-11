@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.pytest_cache/
+
+# Local database
+campus_reviews.db
